@@ -1,6 +1,6 @@
 import { db } from '../config/database';
 import { sendTextMessage } from '../services/whatsapp';
-import { sendMonthlyReportEmail } from '../services/email';
+// import { sendMonthlyReportEmail } from '../services/email';
 import { calcHealthScore } from '../services/finance';
 import { logger } from '../config/logger';
 import { DateTime } from 'luxon';
